@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-surface-sunken text-ink antialiased;
+}
+
+/* Keyboard focus stays visible everywhere. A questionnaire that cannot be
+   completed with a keyboard would be an odd thing to ship from a tool that
+   asks other people whether they have tested for accessibility. */
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-ink;
+}
